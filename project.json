@@ -1,0 +1,29 @@
+{
+  "overview": "GamingGuide.ai is an AI-powered gaming tips app by the Bombastic Team. Browse and search tips for Roblox, Minecraft, Among Us, Valorant, and Fortnite. Track your progress, build streaks, and unlock premium features.",
+  "features": [
+    "Browse and search tips for 5 popular games",
+    "Mark tips as tried and build streaks",
+    "Personalized recommendations based on activity",
+    "Dashboard with stats, badges, and per-game progress",
+    "AI-generated tip summaries",
+    "Paid upgrade via Stripe (50 rupees) for faster, better answers",
+    "Dark neon theme with cyan and magenta accents",
+    "No login required"
+  ],
+  "category": "gaming",
+  "tags": [
+    "gaming",
+    "tips",
+    "tricks",
+    "guides",
+    "ai",
+    "neon",
+    "streaks",
+    "roblox",
+    "minecraft",
+    "fortnite",
+    "valorant",
+    "among-us"
+  ],
+  "last_updated": "2026-04-14T06:39:35.596Z"
+}

@@ -1,0 +1,39 @@
+// Version: 1.0.0
+type Data__791452850<K, V> =
+  {var count : Nat__490723111; kvs : [var ?(K, V)]};
+type Difficulty__397673276 = {#Easy; #Hard; #Medium};
+type Internal__8484328<K, V> =
+  {children : [var ?Node__46230540<K, V>]; data : Data__791452850<K, V>};
+type Leaf__809889148<K, V> = {data : Data__791452850<K, V>};
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type Node__46230540<K, V> =
+  {#internal : Internal__8484328<K, V>; #leaf : Leaf__809889148<K, V>};
+type Tip__314053853 =
+  {
+    aiSummary : Text;
+    createdAt : Int;
+    description : Text;
+    difficulty : Difficulty__397673276;
+    gameId : Text;
+    id : Text;
+    tags : [Text];
+    title : Text;
+    var triedCount : Nat
+  };
+type UpgradeStatus__796763398 =
+  {isPremium : Bool; principalKey : Text; upgradedAt : Int};
+actor {
+  stable apiKeyRef : {var key : Text};
+  stable premiumUsers :
+    {
+      var root : Node__46230540<Text, UpgradeStatus__796763398>;
+      var size : Nat__490723111
+    };
+  stable tips :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Tip__314053853]];
+      var elementIndex : Nat__490723111
+    }
+};

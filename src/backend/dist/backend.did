@@ -1,0 +1,35 @@
+type TipPublic = 
+ record {
+   aiSummary: text;
+   createdAt: int;
+   description: text;
+   difficulty: Difficulty;
+   gameId: text;
+   id: text;
+   tags: vec text;
+   title: text;
+   triedCount: nat;
+ };
+type Difficulty = 
+ variant {
+   Easy;
+   Hard;
+   Medium;
+ };
+service : {
+  askQuestion: (question: text, isPremiumUser: bool) ->
+   (variant {
+      Err: text;
+      Ok: text;
+    });
+  getCallerPrincipal: () -> (text) query;
+  getTip: (id: text) -> (opt TipPublic) query;
+  getTipsByGame: (gameId: text) -> (vec TipPublic) query;
+  isPremium: () -> (bool) query;
+  listTips: () -> (vec TipPublic) query;
+  markTipTried: (id: text) -> (bool);
+  searchTips: (queryText: text) -> (vec TipPublic) query;
+  searchTipsByGame: (gameId: text, queryText: text) -> (vec TipPublic) query;
+  setApiKey: (key: text) -> ();
+  setPremiumStatus: (principalKey: text, status: bool) -> ();
+}
